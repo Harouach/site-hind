@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Site Officiel de Hind Farfar</title>
+    <style>
+        /* On cache tout le contenu par défaut pour la sécurité */
+        #content {
+            display: none;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            background-color: #ffe6f2;
+            background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/320px-Flag_of_Algeria.svg.png");
+            background-repeat: repeat;
+            background-size: 80px auto;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            background-color: rgba(255, 255, 255, 0.95);
+            border: 5px dashed #ff66b2;
+            border-radius: 20px;
+            padding: 30px;
+            margin: 0 auto;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #ff0066;
+            font-size: 2.5em;
+            text-shadow: 2px 2px #ffb3d9;
+            animation: bounce 2s infinite;
+        }
+
+        .photo-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .photo-cadre {
+            background: white;
+            padding: 10px;
+            border: 3px solid #ff66b2;
+            transform: rotate(-3deg);
+            margin: 10px;
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.1);
+            max-width: 220px;
+        }
+
+        .photo-cadre:nth-child(even) {
+            transform: rotate(3deg);
+        }
+
+        .photo-cadre img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        .section {
+            background-color: #fff0f5;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #ff0066;
+        }
+
+        .gros-warning {
+            background-color: #ffcccc;
+            color: #cc0000;
+            font-weight: bold;
+            border: 3px solid #cc0000;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 1.2em;
+        }
+
+        .footer-love {
+            font-size: 1.5em;
+            margin-top: 30px;
+            color: #ff0066;
+            font-weight: bold;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+    
+    <script>
+        // Système de mot de passe simple
+        function verifierMotDePasse() {
+            // METS LE MOT DE PASSE QUE TU VEUX ICI (entre les guillemets)
+            var motDePasseAttendu = "mohlebg."; 
+            
+            var saisie = prompt("Entrez le mot de passe secret pour accéder aux dossiers de Hind :");
+            
+            if (saisie === motDePasseAttendu) {
+                // Si c'est bon, on affiche le site
+                document.getElementById('content').style.display = 'block';
+            } else {
+                alert("Mot de passe incorrect ! Contenu verrouillé.");
+                window.location.reload(); // Relance la page si c'est faux
+            }
+        }
+        
+        // Lance la vérification dès que la page charge
+        window.onload = verifierMotDePasse;
+    </script>
+</head>
+<body>
+
+    <div id="content" class="container">
+        
+        <h1>🚨 ALERTE DOSSIER : Hind Farfar 🚨</h1>
+        
+        <p><em>Bienvenue sur le site non-officiel (mais totalement réaliste) de la bête la plus mignonne de la Terre.</em></p>
+
+        <div class="photo-container">
+            <div class="photo-cadre">
+                <img src="IMG_0636.jpeg" alt="Hind fatigue">
+                <p>Hinf fatigué</p>
+            </div>
+            <div class="photo-cadre">
+                <img src="IMG_0647.jpeg" alt="Hind jsp quoi dire">
+                <p>Hind jsp quoi dire</p>
+            </div>
+            <div class="photo-cadre">
+                <img src="IMG_0648.jpeg" alt="Hind triste">
+                <p>Hind triste</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>1. Présentation (Soyons honnêtes)</h2>
+            <p>Voici <strong>Hind Farfar</strong>. Que dire sur elle ? Elle est officiellement certifiée <strong>bête</strong> et archi <strong>nulle au basket</strong> (sérieux, même un pingouin vise mieux le panier). Ne lui demandez jamais de faire un double-pas, c'est un coup à finir aux urgences.</p>
+        </div>
+
+        <div class="section">
+            <h2>2. Message d'Utilité Publique 🛑</h2>
+            <div class="gros-warning">
+                AVIS À HIND : ARRÊTE DE TRAVAILLER ! <br>
+                Tu es bien trop bête pour ça, tu vas faire sauter l'économie. Par contre, bonne nouvelle... TU ES CHARGÉE EN BAS ! 🍑🔥 Donc le travail, c'est fini, reste à la maison.
+            </div>
+        </div>
+
+        <div class="photo-container" style="justify-content: center;">
+            <div class="photo-cadre" style="max-width: 300px; transform: rotate(0deg);">
+                <img src="IMG_0649.png" alt="Mariage">
+                <p>Pour bientôt restez branché</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>3. La vérité derrière le troll</h2>
+            <p>Malgré tout ton manque de logique, tes bêtises quotidiennes et ton niveau de basket digne d'un enfant de 2 ans...</p>
+            <div class="footer-love">
+                Tu restes TOUT DE MÊME MA FEMME, et je t'aime comme ça ! ❤️💍
+            </div>
+        </div>
+
+        <p style="font-size: 0.8em; color: #777; margin-top: 40px;">
+            Ce site est sponsorisé par le club des nuls au sport et le fan club officiel de l'Algérie. Tahia El Djazaïr ! 🇩🇿
+        </p>
+
+    </div>
+
+</body>
+</html>
